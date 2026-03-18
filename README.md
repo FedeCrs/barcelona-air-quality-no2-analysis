@@ -1,109 +1,102 @@
-# Análisis de la calidad del aire en Barcelona – NO₂ (2019–2025)
-
-Proyecto de análisis de datos y visualización interactiva sobre la evolución del dióxido de nitrógeno (NO₂) en Barcelona utilizando datos abiertos del Ayuntamiento de Barcelona.
-
-El proyecto incluye un pipeline de preparación de datos, análisis exploratorio y un dashboard interactivo desarrollado con Streamlit.
-
----
-
-## Vista del dashboard
-
-Dashboard interactivo desarrollado con Streamlit para explorar la evolución del NO₂ en Barcelona.
+# 🌍 Barcelona Air Quality Analysis (NO₂)
 
 ![Dashboard](figures/dashboard_preview.png)
 
----
-
-## Objetivo del proyecto
-
-Analizar la evolución de las concentraciones de NO₂ en Barcelona entre 2019 y 2025 para identificar:
-
-- tendencias temporales
-- patrones horarios y semanales
-- diferencias entre estaciones de medición
-- comparación con otros contaminantes atmosféricos
-
-Además, se implementa un modelo predictivo exploratorio para ilustrar el potencial de aplicar técnicas de machine learning en el análisis de calidad del aire.
+Analysis of NO₂ pollution levels in Barcelona (2019–2025) using real-world open data.
+This project combines data analysis, visualization and an interactive dashboard to explore urban air quality patterns.
 
 ---
 
-## Herramientas utilizadas
+## 📊 Project Overview
 
-- Python  
-- Pandas  
-- Plotly  
-- Streamlit  
-- Scikit-learn  
-- Datos abiertos del Ayuntamiento de Barcelona  
+Air pollution is a key issue in modern cities.
+This project analyzes NO₂ levels in Barcelona to understand how pollution evolves over time and how it relates to human activity.
 
 ---
 
-## Dashboard interactivo
+## 🎯 Objectives
 
-El proyecto incluye un dashboard interactivo que permite explorar los datos de contaminación de forma dinámica.
-
-Principales funcionalidades:
-
-- evolución temporal del NO₂
-- patrones horarios y semanales
-- distribución espacial por estaciones
-- comparación entre contaminantes
-- modelo predictivo exploratorio
+* Analyze long-term trends in NO₂ levels
+* Identify hourly and weekly patterns
+* Compare pollution across monitoring stations
+* Explore relationships with other pollutants
+* Build a simple predictive model
 
 ---
 
-## Estructura del proyecto
+## 🛠️ Tech Stack
 
-- data/ → datos crudos y procesados
-- figures/ → gráficos exportados
-- notebooks/ → análisis exploratorio y construcción del dataset
-- reports/ → informe final del proyecto
-- streamlit_app/ → dashboard interactivo
-- requirements.txt → dependencias del proyecto
-
+* Python
+* Pandas
+* Plotly
+* Streamlit
+* Scikit-learn
 
 ---
 
-## Fuente de datos
+## 📈 Key Insights
 
-Portal de datos abiertos del Ayuntamiento de Barcelona  
-Red de estaciones de calidad del aire
-
----
-
-## Cómo ejecutar el proyecto
-
-Instalar dependencias
-
-- pip install -r requirements.txt
+* Significant drop in NO₂ levels during COVID lockdown
+* Clear peaks during traffic hours
+* Differences between central and peripheral stations
+* Signs of pollution recovery after 2022
 
 ---
 
-## Generar dataset procesado
+## 🖥️ Interactive Dashboard
 
-Ejecutar el notebook:
+The project includes a Streamlit dashboard to explore the data dynamically:
 
-- notebooks/no2_barcelona_analysis.ipynb
+* Time series evolution
+* Hourly patterns
+* Station comparison
+* Pollutant comparison
+* Predictive visualization
 
----
+👉 Run locally:
 
-## Ejecutar el dashboard
-
-- streamlit run streamlit_app/app.py
-
----
-
-## Presentación
-
-Puedes ver la presentación del proyecto aquí:
-
-- presentation/presentation_no2_barcelona.pdf
+```bash
+streamlit run streamlit_app/app.py
+```
 
 ---
 
-## Autor
+## 📂 Project Structure
+
+* `data/` → raw and processed data
+* `notebooks/` → exploratory analysis
+* `reports/` → final report
+* `streamlit_app/` → dashboard
+* `requirements.txt`
+
+---
+
+## 📦 Data Source
+
+* Barcelona Open Data Portal
+* Air quality monitoring stations
+
+---
+
+## 🚀 How to Run
+
+```bash
+pip install -r requirements.txt
+streamlit run streamlit_app/app.py
+```
+
+---
+
+## 👤 Author
 
 Fede Caruso
 
-LinkedIn:  
-- https://linkedin.com/in/fede-caruso
+🔗 LinkedIn: https://linkedin.com/in/fede-caruso
+
+---
+
+⭐ If you like this project, feel free to explore the code and connect!
+
+
+
+
