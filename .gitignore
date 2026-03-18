@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.env
+.venv
+venv/
+
+# MacOS
+.DS_Store
+
+# Raw data
+data/raw/
+
+# Streamlit cache
+.streamlit/
+
+# Logs
+*.log
